@@ -18,8 +18,7 @@ These are academic projects. FreshMart and the AWS project use fictional data.
 
 ## Background
 
-- **Studying:** Graduate Certificate in Applied Data Analytics & Visualization, Sheridan College
-- **Education:** Bachelor of Commerce, computer programming diploma and software QA testing certificate
+- **Education:** Bachelor of Commerce + 2 years computer programming diploma + currently pursuing a graduate certificate in applied data analytics & visualization
 - **Experience:** About 3.5 years in administrative work, an 8-month software development co-op, and volunteer data integrity work
 
 ## Currently
