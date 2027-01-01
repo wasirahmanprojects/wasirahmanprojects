@@ -4,7 +4,7 @@ I'm a data analytics student at Sheridan College in the Greater Toronto Area. I 
 
 **Open to:** Data Analyst, Reporting Analyst and Business Analyst roles in the GTA (on-site, hybrid or remote)
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/wasi-rahman-101/)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/wasi-rahman-101/) | [Email](wasirahman1990@gmail.com)
 
 ## Featured projects
 
